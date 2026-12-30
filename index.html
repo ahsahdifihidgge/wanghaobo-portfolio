@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>王颢博 · 作品集</title>
+<meta name="description" content="王颢博作品集：AI视频生成、剪映漫剪、AE MG动画。求职方向：AI视频生成 / AI短剧制作 · MG动画。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#0b0d10; --bg2:#11141a; --panel:#161b23; --line:#262d38;
+  --ink:#f2f0ea; --muted:#a7adb8; --faint:#6e7684;
+  --red:#e63b2e; --red-soft:rgba(230,59,46,.14); --gold:#d8b36a;
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans SC",system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:40;background:rgba(11,13,16,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:6px;height:54px;overflow-x:auto;scrollbar-width:none}
+nav .wrap::-webkit-scrollbar{display:none}
+nav .brand{font-family:"Noto Serif SC",serif;font-weight:900;font-size:17px;letter-spacing:.12em;margin-right:auto;white-space:nowrap}
+nav .brand i{color:var(--red);font-style:normal}
+nav a{text-decoration:none;font-size:14px;color:var(--muted);padding:8px 11px;border-radius:8px;white-space:nowrap;min-height:36px;display:inline-flex;align-items:center}
+nav a:hover{color:var(--ink);background:var(--panel)}
+nav a.cta{color:#fff;background:var(--red);font-weight:700}
+nav a.cta:hover{background:#c92f23}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 30%;opacity:.5}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,13,16,.96) 8%,rgba(11,13,16,.72) 52%,rgba(11,13,16,.25)),linear-gradient(0deg,var(--bg) 2%,transparent 40%)}
+.hero-in{position:relative;padding-top:74px;padding-bottom:56px}
+.hero .kicker{font-size:13px;letter-spacing:.34em;color:var(--gold);font-weight:700;margin-bottom:14px}
+.hero h1{font-family:"Noto Serif SC",serif;font-weight:900;font-size:clamp(52px,11vw,96px);line-height:1.05;letter-spacing:.04em}
+.hero h1 .dot{color:var(--red)}
+.hero .role{margin-top:16px;font-size:clamp(16px,3.4vw,21px);font-weight:500}
+.hero .role b{color:var(--gold);font-weight:700}
+.hero p.intro{margin-top:12px;max-width:560px;color:var(--muted);font-size:15.5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{font-size:13.5px;padding:6px 13px;border:1px solid var(--line);border-radius:999px;background:rgba(22,27,35,.75)}
+.chip.hot{border-color:rgba(230,59,46,.55);background:var(--red-soft)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:10px;text-decoration:none;font-weight:700;font-size:15px;border:1px solid var(--line);background:rgba(22,27,35,.8)}
+.btn.primary{background:var(--red);border-color:var(--red);color:#fff}
+.btn.primary:hover{background:#c92f23}
+.btn:hover{border-color:var(--faint)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:44px;max-width:760px}
+.stat{background:rgba(17,20,26,.92);padding:16px 14px}
+.stat b{display:block;font-family:"Noto Serif SC",serif;font-size:clamp(20px,4.5vw,28px);font-weight:900;line-height:1.2}
+.stat b em{font-style:normal;color:var(--red)}
+.stat span{font-size:12.5px;color:var(--muted)}
+.hero-cap{position:relative;padding:0 0 16px;font-size:12px;color:var(--faint)}
+.hero-cap .wrap{text-align:right}
+section{padding:64px 0 8px}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:8px;flex-wrap:wrap}
+.sec-head .no{font-family:"Noto Serif SC",serif;color:var(--red);font-weight:900;font-size:15px;letter-spacing:.2em}
+.sec-head h2{font-family:"Noto Serif SC",serif;font-weight:900;font-size:clamp(26px,5.5vw,36px);letter-spacing:.03em}
+.sec-sub{color:var(--muted);font-size:15px;max-width:720px;margin-bottom:28px}
+.feature{display:grid;grid-template-columns:1.55fr 1fr;background:var(--bg2);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-bottom:22px}
+.feature .shot{position:relative;min-height:300px;cursor:zoom-in}
+.feature .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.feature .shot.playable{cursor:default;background:#000}
+.feature .shot video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000;display:block}
+.badge{pointer-events:none;position:absolute;top:14px;left:14px;background:var(--red);color:#fff;font-size:12.5px;font-weight:700;padding:4px 11px;border-radius:6px;letter-spacing:.08em}
+.feature .body{padding:28px 28px 24px;display:flex;flex-direction:column}
+.feature h3{font-family:"Noto Serif SC",serif;font-size:28px;font-weight:900}
+.feature h3 small{font-size:14px;color:var(--gold);font-family:"Noto Sans SC",sans-serif;font-weight:700;margin-left:8px;letter-spacing:.1em}
+.quote{margin:16px 0;padding:14px 16px;border-left:3px solid var(--red);background:var(--red-soft);font-family:"Noto Serif SC",serif;font-size:19px;font-weight:600;line-height:1.55}
+.feature p{color:var(--muted);font-size:14.5px}
+.spec{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:18px}
+.spec span{font-size:12.5px;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:3px 9px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.card .shot{position:relative;aspect-ratio:4/3;overflow:hidden;cursor:zoom-in;background:#000}
+.card .shot img{width:100%;height:100%;object-fit:cover;object-position:center 22%;transition:transform .45s ease}
+.card .shot video{width:100%;height:100%;object-fit:contain;background:#000;display:block}
+.card .shot.playable{cursor:default}
+.file-note{font-size:13px;color:var(--gold);margin-top:12px}
+.card:hover .shot img{transform:scale(1.045)}
+.card .dur{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.72);color:#fff;font-size:12px;font-weight:700;padding:2px 8px;border-radius:5px}
+.card .body{padding:16px 17px 17px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:17px;font-weight:700}
+.card h3 small{color:var(--faint);font-weight:500;font-size:12.5px;margin-left:7px}
+.card p{color:var(--muted);font-size:13.5px;margin-top:6px}
+.card .spec{padding-top:13px}
+.mj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.mj-card{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.mj-cover{position:relative;aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:20px;background:radial-gradient(120% 120% at 85% 0%,rgba(230,59,46,.22),transparent 55%),linear-gradient(150deg,#1a2029,#0d1015 70%)}
+.mj-cover::before{content:"";position:absolute;inset:12px;border:1px solid rgba(242,240,234,.14);border-radius:8px;pointer-events:none}
+.mj-cover .mj-kind{font-size:12px;font-weight:700;letter-spacing:.42em;text-indent:.42em;color:var(--gold)}
+.mj-cover .mj-title{font-family:"Noto Serif SC",serif;font-weight:900;font-size:clamp(24px,3.4vw,32px);line-height:1.25;letter-spacing:.04em}
+.mj-cover .mj-rule{width:44px;height:3px;border-radius:2px;background:var(--red)}
+.mj-cover .mj-sub{font-size:12.5px;color:var(--muted);letter-spacing:.14em}
+.mj-card .body{padding:16px 17px 17px;display:flex;flex-direction:column;flex:1}
+.mj-card h3{font-size:17px;font-weight:700}
+.mj-card .file-note{margin-top:7px}
+a.mj-card{text-decoration:none;transition:border-color .2s ease,transform .2s ease}
+a.mj-card:hover{border-color:rgba(230,59,46,.6);transform:translateY(-2px)}
+.mj-card .topics{color:var(--muted);font-size:13px;margin-top:6px;line-height:1.55}
+.mj-card .go{margin-top:auto;padding-top:13px;font-size:13.5px;font-weight:700;color:#ff8a7d}
+.dy-btn{display:inline-flex;align-items:center;gap:7px;margin-top:16px;min-height:42px;padding:9px 17px;border-radius:9px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;font-size:14.5px}
+.dy-btn:hover{background:#c92f23}
+.tag{font-size:12px;font-weight:700;color:var(--gold);border:1px solid rgba(216,179,106,.45);padding:3px 10px;border-radius:999px;white-space:nowrap}
+.tag.red{color:#ff8a7d;border-color:rgba(230,59,46,.5)}
+.ae{display:grid;grid-template-columns:1fr 1.25fr;background:linear-gradient(135deg,#131a2c,#0e1420 60%);border:1px solid #26324a;border-radius:18px;overflow:hidden}
+.ae .art{position:relative;min-height:280px;display:flex;align-items:center;justify-content:center}
+.ae .art svg{width:min(62%,240px);height:auto}
+.ae .body{padding:30px 30px 26px}
+.ae h3{font-family:"Noto Serif SC",serif;font-size:27px;font-weight:900}
+.ae h3 small{font-size:13px;color:var(--gold);font-family:"Noto Sans SC",sans-serif;font-weight:700;margin-left:8px;letter-spacing:.1em}
+.ae p{color:#b9c2d4;font-size:14.5px;margin-top:12px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:22px}
+.step{border:1px solid #2b3852;border-radius:10px;padding:11px 12px;background:rgba(255,255,255,.03)}
+.step b{display:block;font-size:14.5px}
+.step span{font-size:12px;color:#8fa0bd}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.skill-box{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.skill-box h3{font-size:16px;font-weight:700;margin-bottom:4px}
+.skill-box h3 i{color:var(--red);font-style:normal;margin-right:8px}
+.skill-box p{color:var(--faint);font-size:13px;margin-bottom:14px}
+.skill-box .chips{margin-top:0}
+.skill-box .chip{background:var(--panel)}
+.resume{display:grid;grid-template-columns:1fr 1.6fr;gap:18px}
+.r-box{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.r-box h3{font-family:"Noto Serif SC",serif;font-size:19px;font-weight:900;margin-bottom:16px}
+.kv{display:grid;grid-template-columns:78px 1fr;gap:9px 12px;font-size:14.5px}
+.kv dt{color:var(--faint)}
+.kv dd a{text-decoration:none;border-bottom:1px dotted var(--faint)}
+.tl{position:relative;padding-left:22px}
+.tl::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:1px;background:var(--line)}
+.tl-item{position:relative;padding-bottom:22px}
+.tl-item:last-child{padding-bottom:2px}
+.tl-item::before{content:"";position:absolute;left:-22px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--bg2);border:2px solid var(--red)}
+.tl-item .when{font-size:12.5px;color:var(--gold);font-weight:700;letter-spacing:.06em}
+.tl-item b{display:block;font-size:16px;margin-top:2px}
+.tl-item p{color:var(--muted);font-size:13.5px;margin-top:3px}
+footer{margin-top:72px;border-top:1px solid var(--line);background:var(--bg2)}
+footer .wrap{padding:52px 20px 40px;text-align:center}
+footer .big{font-family:"Noto Serif SC",serif;font-weight:900;font-size:clamp(26px,6vw,40px);line-height:1.3}
+footer .big em{font-style:normal;color:var(--red)}
+footer p{color:var(--muted);margin:12px auto 24px;max-width:520px;font-size:15px}
+footer .hero-actions{justify-content:center;margin-top:0}
+.copy{margin-top:38px;font-size:12.5px;color:var(--faint)}
+.lb{position:fixed;inset:0;z-index:80;background:rgba(5,6,8,.94);display:none;align-items:center;justify-content:center;padding:22px}
+.lb.open{display:flex}
+.lb figure{max-width:min(1020px,100%);text-align:center}
+.lb img{max-height:82vh;width:auto;max-width:100%;margin:0 auto;border-radius:10px}
+.lb figcaption{color:var(--muted);font-size:13.5px;margin-top:13px}
+.lb button{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:19px;cursor:pointer}
+@media(max-width:860px){
+  .feature,.ae{grid-template-columns:1fr}
+  .feature .shot{min-height:0;aspect-ratio:16/9}
+  .grid,.mj-grid{grid-template-columns:repeat(2,1fr)}
+  .skills,.resume{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  section{padding-top:48px}
+  .hero-in{padding-top:52px;padding-bottom:42px}
+  nav .wrap{flex-wrap:wrap;height:auto;padding-top:8px;padding-bottom:8px;overflow-x:visible}
+  nav a{padding:6px 9px;font-size:13.5px}
+}
+@media(max-width:520px){
+  .grid,.mj-grid{grid-template-columns:1fr}
+  .card .shot{aspect-ratio:16/10}
+  nav .brand{margin-right:4px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .card .shot img{transition:none}
+}
+@media print{
+  nav,.lb,.hero-actions{display:none}
+  body{background:#fff;color:#111}
+}
+</style>
+</head>
+<body>
+
+<nav aria-label="作品集导航">
+  <div class="wrap">
+    <span class="brand">王颢博<i>·</i>作品集</span>
+    <a href="#ai">AI视频</a>
+    <a href="#manjian">剪映漫剪</a>
+    <a href="#ae">AE作品</a>
+    <a href="#skills">技能工具</a>
+    <a href="#resume">简历摘要</a>
+    <a class="cta" href="tel:18365631259">联系我</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-bg"><img src="assets/zhanshen.jpg" alt="《斩神》AI漫剧故事宫格首帧：少女剑客登天梯斩神的九格分镜"></div>
+  <div class="wrap hero-in">
+    <p class="kicker">PORTFOLIO · 数字媒体 / AIGC</p>
+    <h1>王颢博<span class="dot">。</span></h1>
+    <p class="role">用 AI 生成画面，用剪辑讲故事 —— <b>AI 视频 · 漫剪 · MG 动画</b></p>
+    <p class="intro">21 岁，数字媒体技术在读。从 AE 动效、剪映漫剪一路做到可灵 AI 漫剧：会写脚本、拆分镜、做动效包装，也能独立把一条片子从想法交付成片。</p>
+    <div class="chips" aria-label="求职方向">
+      <span class="chip hot">AI 短剧 / AI 视频</span>
+      <span class="chip">MG 动画</span>
+      <span class="chip">剪映漫剪 / 短视频包装</span>
+    </div>
+    <div class="hero-actions">
+      <a class="btn primary" href="#ai">看作品</a>
+      <a class="btn" href="tel:18365631259">电话 18365631259</a>
+      <a class="btn" href="mailto:2418896033@qq.com">2418896033@qq.com</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>10<em>万</em></b><span>知识类短视频账号累计播放</span></div>
+      <div class="stat"><b>6<em> 部</em></b><span>AI 视频作品（漫剧 / 真人感 / 动作向）</span></div>
+      <div class="stat"><b>3<em> 分钟</em></b><span>独立完成的 AE MG 动画毕设</span></div>
+      <div class="stat"><b>前 30<em>%</em></b><span>专业成绩 · GPA 3.0 / 4.0</span></div>
+    </div>
+  </div>
+  <div class="hero-cap"><div class="wrap">主视觉：《斩神》故事宫格首帧（九格分镜）</div></div>
+</header>
+
+<main class="wrap">
+
+  <section id="ai">
+    <div class="sec-head"><span class="no">01</span><h2>AI 视频作品</h2></div>
+    <p class="sec-sub">可灵 4.5 等 AI 视频工具生成。做法不是一句话抽卡：先做故事宫格首帧锁定分镜与人物，再用五段式提示词逐段控制镜头、动作、台词与音效。下方 6 部作品点播放键即可直接观看；置顶《斩神》点击封面或按钮跳转抖音看 65 秒完整版，封面即其故事宫格首帧。</p>
+
+    <article class="feature">
+      <a class="shot" href="https://v.douyin.com/MMWKWZnO3KU/" target="_blank" rel="noopener noreferrer" aria-label="在抖音观看《斩神》完整版，时长65秒，封面为九格故事宫格首帧">
+        <img src="assets/zhanshen.jpg" alt="《斩神》AI漫剧故事宫格首帧：少女剑客登天梯斩神的九格分镜">
+        <span class="badge">代表作 · 抖音完整版</span>
+      </a>
+      <div class="body">
+        <h3>《斩神》<small>AI 漫剧短片</small></h3>
+        <div class="quote">「苍天无眼，我便替天开眼！<br>天若压我，我便劈天！」</div>
+        <p>少女剑客登天梯、一刀斩碎神明光环。45 秒完整叙事：控诉 → 宣战 → 出刀 → 胜利宣言，四句战吼台词逐句卡住画面动作。故事宫格首帧锁定人物与九个关键镜头，五段式提示词控制打击感、音效同步与角色一致性。</p>
+        <a class="dy-btn" href="https://v.douyin.com/MMWKWZnO3KU/" target="_blank" rel="noopener noreferrer">在抖音看《斩神》完整版（65 秒）↗</a>
+        <div class="spec"><span>可灵 4.5</span><span>45 秒 AI 漫剧短片</span><span>故事宫格首帧 + 五段式提示词</span><span>独立完成分镜 / 台词 / 音效设计</span></div>
+      </div>
+    </article>
+
+    <div class="grid">
+      <article class="card">
+        <div class="shot playable">
+          <video controls preload="metadata" playsinline poster="assets/dec30.jpg" src="https://wandering-hat-fa2c.zzz1572682452.workers.dev/assets/dec30.mp4" aria-label="雨夜里撑伞的男女真人感画面，视频时长 0:28"></video>
+        </div>
+        <div class="body">
+          <h3>雨夜撑伞<small>12月30日</small></h3>
+          <p>雨夜街头男女对视的真人感短片，湿发、反光地面与暖光背景的氛围控制。</p>
+          <div class="spec"><span>真人感</span><span>竖屏 1080×1920</span></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="shot playable">
+          <video controls preload="metadata" playsinline poster="assets/dec29.jpg" src="https://wandering-hat-fa2c.zzz1572682452.workers.dev/assets/dec29.mp4" aria-label="便利店场景真人感画面，视频时长 0:21"></video>
+        </div>
+        <div class="body">
+          <h3>便利店<small>12月29日</small></h3>
+          <p>便利店场景真人感短片，日常场景里的人物状态与光线氛围。</p>
+          <div class="spec"><span>真人感</span><span>1080×1404</span></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="shot playable">
+          <video controls preload="metadata" playsinline poster="assets/final-v2.jpg" src="https://wandering-hat-fa2c.zzz1572682452.workers.dev/assets/final-v2.mp4" aria-label="银发面罩角色俯冲向镜头的动作画面，视频时长 0:18"></video>
+        </div>
+        <div class="body">
+          <h3>银发面罩<small>动作向</small></h3>
+          <p>银发面罩角色俯冲镜头的动作向短片，强透视与冲击感构图。</p>
+          <div class="spec"><span>动作向</span><span>竖屏 720×1280</span></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="shot playable">
+          <video controls preload="metadata" playsinline poster="assets/vivago.jpg" src="https://wandering-hat-fa2c.zzz1572682452.workers.dev/assets/vivago.mp4" aria-label="校园走廊真人感画面，视频时长 0:40"></video>
+        </div>
+        <div class="body">
+          <h3>校园走廊<small>真人感</small></h3>
+          <p>校园走廊场景的真人感短片，40 秒横屏叙事。</p>
+          <div class="spec"><span>真人感</span><span>横屏 1280×720</span></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="shot playable">
+          <video controls preload="metadata" playsinline poster="assets/dec14.jpg" src="https://wandering-hat-fa2c.zzz1572682452.workers.dev/assets/dec14.mp4" aria-label="动漫角色特写画面，字幕林思之，视频时长 0:23"></video>
+        </div>
+        <div class="body">
+          <h3>林思之<small>12月14日</small></h3>
+          <p>动漫角色特写短片，带画面字幕的角色向表达。</p>
+          <div class="spec"><span>动漫风</span><span>横屏 1890×1080</span></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="shot playable">
+          <video controls preload="metadata" playsinline poster="assets/raincoat.jpg" src="https://portfolio-raincoat.zzz1572682452.workers.dev/raincoat.mp4" aria-label="雨衣女人站在门外猫眼视角的悬疑画面，视频时长 0:15"></video>
+        </div>
+        <div class="body">
+          <h3>雨夜敲门<small>悬疑短片</small></h3>
+          <p>猫眼视角开场：湿透雨衣的女人站在门外，室内持刀对峙。真人感悬疑氛围与镜头语言练习。</p>
+          <div class="spec"><span>即梦 AI</span><span>竖屏 1080×1890</span><span>15 秒</span></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="shot playable">
+          <video controls preload="metadata" playsinline poster="assets/xiaoxiaole.jpg" src="https://portfolio-videos2.zzz1572682452.workers.dev/xiaoxiaole.mp4" aria-label="外星人与小黄鸡消消乐AI短片，时长0:29"></video>
+        </div>
+        <div class="body">
+          <h3>外星人消消乐<small>开心消消乐AI视频</small></h3>
+          <p>固定角色AI短剧：白T男主与青色外星人、小黄鸡同框，台词对位、结尾三连消。角色一致性与多段生成拼接练习。</p>
+          <div class="spec"><span>AI生成</span><span>竖屏 720×960</span><span>29 秒</span></div>
+        </div>
+      </article>
+
+
+      <article class="card">
+        <div class="shot playable">
+          <video controls preload="metadata" playsinline poster="assets/dec12.jpg" src="https://portfolio-videos2.zzz1572682452.workers.dev/dec12.mp4" aria-label="婚纱新人坐在车内真人感AI短片，时长0:15"></video>
+        </div>
+        <div class="body">
+          <h3>婚纱新人<small>12月12日</small></h3>
+          <p>真人感AI短片：婚纱新人车内对视，人物面部与服装细节稳定，情绪氛围向。</p>
+          <div class="spec"><span>AI生成</span><span>竖屏 1080×1404</span><span>15 秒</span></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="body" style="justify-content:center;padding:26px 22px">
+          <h3 style="font-family:'Noto Serif SC',serif;font-size:21px;line-height:1.45">我的 AI 视频工作流</h3>
+          <p style="font-size:14px;margin-top:10px">选题与台词先行 → 故事宫格首帧锁分镜 → 五段式提示词逐段生成 → 剪映精剪、字幕与音效 → Video2X 超分补帧交付。每一环都可控，而不是抽卡碰运气。</p>
+          <div class="spec"><span>可灵 4.5</span><span>剪映</span><span>Video2X</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="manjian">
+    <div class="sec-head"><span class="no">02</span><h2>剪映漫剪</h2></div>
+    <p class="sec-sub">抖音漫剪持续更新中：选段、卡点、字幕包装一条龙。点击卡片跳转抖音观看原版成片。</p>
+    <div class="mj-grid">
+      <a class="mj-card" href="https://v.douyin.com/Js8xJlEPztk/" target="_blank" rel="noopener noreferrer" aria-label="在抖音观看：我会找到逆转时间的公式">
+        <div class="mj-cover" aria-hidden="true">
+          <span class="mj-kind">剪映漫剪 · 抖音</span>
+          <span class="mj-title">超时空辉夜姬</span>
+          <span class="mj-rule"></span>
+          <span class="mj-sub">点击跳转抖音观看</span>
+        </div>
+        <div class="body">
+          <h3>我会找到逆转时间的公式</h3>
+          <p class="topics">#超时空辉夜姬 #月见八千代 #动漫编年史</p>
+          <span class="go">在抖音观看 ↗</span>
+        </div>
+      </a>
+
+      <a class="mj-card" href="https://v.douyin.com/hDBTVNItT9A/" target="_blank" rel="noopener noreferrer" aria-label="在抖音观看：给我一分五十秒，点燃你的肾上腺素">
+        <div class="mj-cover" aria-hidden="true">
+          <span class="mj-kind">剪映漫剪 · 抖音</span>
+          <span class="mj-title">航海王最终章</span>
+          <span class="mj-rule"></span>
+          <span class="mj-sub">点击跳转抖音观看</span>
+        </div>
+        <div class="body">
+          <h3>给我一分五十秒，点燃你的肾上腺素</h3>
+          <p class="topics">#航海王最终章 #被选召的漫剪团</p>
+          <span class="go">在抖音观看 ↗</span>
+        </div>
+      </a>
+
+      <a class="mj-card" href="https://v.douyin.com/jD2iIqE75Z8/" target="_blank" rel="noopener noreferrer" aria-label="在抖音观看：我即是卡密">
+        <div class="mj-cover" aria-hidden="true">
+          <span class="mj-kind">剪映漫剪 · 抖音</span>
+          <span class="mj-title">夜神月</span>
+          <span class="mj-rule"></span>
+          <span class="mj-sub">点击跳转抖音观看</span>
+        </div>
+        <div class="body">
+          <h3>我即是卡密</h3>
+          <p class="topics">#夜神月 #动漫编年史</p>
+          <span class="go">在抖音观看 ↗</span>
+        </div>
+      </a>
+
+
+      <a class="mj-card" href="https://v.douyin.com/jvBO-F94hOc/" target="_blank" rel="noopener noreferrer" aria-label="在抖音观看：两面宿傩">
+        <div class="mj-cover" aria-hidden="true">
+          <span class="mj-kind">剪映漫剪 · 抖音</span>
+          <span class="mj-title">新宿对决</span>
+          <span class="mj-rule"></span>
+          <span class="mj-sub">点击跳转抖音观看</span>
+        </div>
+        <div class="body">
+          <h3>两面宿傩</h3>
+          <p class="topics">#新宿对决 #静止系</p>
+          <span class="go">在抖音观看 ↗</span>
+        </div>
+      </a>
+
+      <a class="mj-card" href="https://v.douyin.com/xKoBeNRnnoQ/" target="_blank" rel="noopener noreferrer" aria-label="在抖音观看：时间很快来到12月24日">
+        <div class="mj-cover" aria-hidden="true">
+          <span class="mj-kind">剪映漫剪 · 抖音</span>
+          <span class="mj-title">新宿对决</span>
+          <span class="mj-rule"></span>
+          <span class="mj-sub">点击跳转抖音观看</span>
+        </div>
+        <div class="body">
+          <h3>时间很快来到12月24日</h3>
+          <p class="topics">#新宿对决</p>
+          <span class="go">在抖音观看 ↗</span>
+        </div>
+      </a>
+
+      <a class="mj-card" href="https://v.douyin.com/eE9Dpnrh_kM/" target="_blank" rel="noopener noreferrer" aria-label="在抖音观看：世界很吵，可我只听见自己的心跳">
+        <div class="mj-cover" aria-hidden="true">
+          <span class="mj-kind">剪映漫剪 · 抖音</span>
+          <span class="mj-title">情绪风漫剪</span>
+          <span class="mj-rule"></span>
+          <span class="mj-sub">点击跳转抖音观看</span>
+        </div>
+        <div class="body">
+          <h3>世界很吵，可我只听见自己的心跳</h3>
+          <p class="topics">#混剪天团 #情绪风漫剪</p>
+          <span class="go">在抖音观看 ↗</span>
+        </div>
+      </a>
+
+      <a class="mj-card" href="https://v.douyin.com/9chEgrjNL3I/" target="_blank" rel="noopener noreferrer" aria-label="在抖音观看：樱花坠处心归处，蝶舞翩跹愿相随">
+        <div class="mj-cover" aria-hidden="true">
+          <span class="mj-kind">剪映漫剪 · 抖音</span>
+          <span class="mj-title">罪恶王冠</span>
+          <span class="mj-rule"></span>
+          <span class="mj-sub">点击跳转抖音观看</span>
+        </div>
+        <div class="body">
+          <h3>樱花坠处心归处，蝶舞翩跹愿相随</h3>
+          <p class="topics">#罪恶王冠</p>
+          <span class="go">在抖音观看 ↗</span>
+        </div>
+      </a>
+
+      <a class="mj-card" href="https://v.douyin.com/PepUma51RVI/" target="_blank" rel="noopener noreferrer" aria-label="在抖音观看：雪落下来的时候，我才发现，有些人不是走远了，是我再也追不上了">
+        <div class="mj-cover" aria-hidden="true">
+          <span class="mj-kind">剪映漫剪 · 抖音</span>
+          <span class="mj-title">钢铁侠</span>
+          <span class="mj-rule"></span>
+          <span class="mj-sub">点击跳转抖音观看</span>
+        </div>
+        <div class="body">
+          <h3>雪落下来的时候，我才发现，有些人不是走远了，是我再也追不上了</h3>
+          <p class="topics">#钢铁侠 #复仇者联盟 #托尼斯塔克</p>
+          <span class="go">在抖音观看 ↗</span>
+        </div>
+      </a>
+
+      <a class="mj-card" href="https://v.douyin.com/VMFa-ciJELE/" target="_blank" rel="noopener noreferrer" aria-label="在抖音观看：你说的那个想一起过冬天的人到底是谁，走我带你瞧瞧">
+        <div class="mj-cover" aria-hidden="true">
+          <span class="mj-kind">剪映漫剪 · 抖音</span>
+          <span class="mj-title">钢铁侠 · 小浣熊</span>
+          <span class="mj-rule"></span>
+          <span class="mj-sub">点击跳转抖音观看</span>
+        </div>
+        <div class="body">
+          <h3>你说的那个想一起过冬天的人到底是谁，走我带你瞧瞧</h3>
+          <p class="topics">#钢铁侠 #小浣熊 #复仇者联盟</p>
+          <span class="go">在抖音观看 ↗</span>
+        </div>
+      </a>
+
+      <a class="mj-card" href="https://v.douyin.com/SDfRdgCFUPQ/" target="_blank" rel="noopener noreferrer" aria-label="在抖音观看：添麻烦了">
+        <div class="mj-cover" aria-hidden="true">
+          <span class="mj-kind">剪映漫剪 · 抖音</span>
+          <span class="mj-title">钢铁侠 · 小浣熊</span>
+          <span class="mj-rule"></span>
+          <span class="mj-sub">点击跳转抖音观看</span>
+        </div>
+        <div class="body">
+          <h3>添麻烦了</h3>
+          <p class="topics">#钢铁侠 #小浣熊 #复仇者联盟</p>
+          <span class="go">在抖音观看 ↗</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section id="ae">
+    <div class="sec-head"><span class="no">03</span><h2>AE 作品</h2></div>
+    <p class="sec-sub">After Effects 是我的基本功：动效表达式、E3D 插件、MG 动画脚本拆分，都在毕业设计里完整跑过一遍。</p>
+    <article class="ae">
+      <div class="art" style="padding:0">
+        <img src="assets/bishe.jpg" alt="《熬夜与睡眠》毕设画面：睡眠标准，成年人每晚睡7到8小时" style="width:100%;height:100%;object-fit:cover;display:block">
+        <span class="badge">毕业设计 · 完整版 3 分 15 秒</span>
+      </div>
+      <div class="body">
+        <h3>《熬夜与睡眠》<small>MG 动画科普短片 · 毕业设计</small></h3>
+        <p>大学生睡眠健康科普，约 3 分钟。一个人独立负责全流程：选题策划、脚本与分镜拆分、Illustrator 绘制扁平矢量元素、After Effects 动效制作（含 E3D 与表达式），最终交付成片。</p>
+        <p>这条片子证明的是完整交付能力——不是只会某个软件的操作，而是能把一个主题从零做成能播的作品。</p>
+        <div class="steps">
+          <div class="step"><b>策划</b><span>选题 / 脚本</span></div>
+          <div class="step"><b>分镜</b><span>MG 脚本拆分</span></div>
+          <div class="step"><b>动效</b><span>AE + Illustrator</span></div>
+          <div class="step"><b>交付</b><span>3 分 15 秒成片（1920×1080 原版，完整版可另行提供）</span></div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section id="skills">
+    <div class="sec-head"><span class="no">04</span><h2>技能工具</h2></div>
+    <p class="sec-sub">四条线互相打通：设计打底、AI 生成、剪辑包装、内容运营，一个人能跑完短视频全流程。</p>
+    <div class="skills">
+      <div class="skill-box">
+        <h3><i>◆</i>AI 生成</h3>
+        <p>从提示词工程到本地部署，AIGC 全链路</p>
+        <div class="chips">
+          <span class="chip hot">可灵 4.5 视频生成</span>
+          <span class="chip">MiniMax AI 视频抽卡生成</span>
+          <span class="chip">先生成分镜图 / 故事宫格首帧，再生成视频</span>
+          <span class="chip">五段式提示词</span>
+          <span class="chip">AIGC 工程师</span>
+          <span class="chip">Ollama 等开源 AI 工具部署与调试</span>
+        </div>
+      </div>
+      <div class="skill-box">
+        <h3><i>◆</i>动效与设计</h3>
+        <p>数字媒体技术专业训练，MG 动画完整交付过</p>
+        <div class="chips">
+          <span class="chip hot">After Effects</span>
+          <span class="chip">E3D 插件</span>
+          <span class="chip">动效表达式</span>
+          <span class="chip">Photoshop</span>
+          <span class="chip">Illustrator（VI 标准色卡）</span>
+          <span class="chip">MG 动画脚本拆分</span>
+          <span class="chip">扁平矢量 Logo / UI 图标</span>
+        </div>
+      </div>
+      <div class="skill-box">
+        <h3><i>◆</i>剪辑与包装</h3>
+        <p>漫剪与短视频的剪辑、字幕、画质处理</p>
+        <div class="chips">
+          <span class="chip hot">剪映漫剪</span>
+          <span class="chip">短视频剪辑与包装</span>
+          <span class="chip">Video2X 超分补帧</span>
+          <span class="chip">封面与字幕包装</span>
+        </div>
+      </div>
+      <div class="skill-box">
+        <h3><i>◆</i>内容与运营</h3>
+        <p>自己做过账号，知道内容为什么有人看</p>
+        <div class="chips">
+          <span class="chip hot">知识类短视频脚本创作</span>
+          <span class="chip">小红书图文</span>
+          <span class="chip">抖音漫剪发布</span>
+          <span class="chip">账号累计播放 10 万</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="resume">
+    <div class="sec-head"><span class="no">05</span><h2>简历摘要</h2></div>
+    <p class="sec-sub"><a href="resume.pdf" download style="color:#e8c476">下载完整简历 PDF</a></p>
+    <div class="resume">
+      <div class="r-box">
+        <h3>基本信息</h3>
+        <dl class="kv">
+          <dt>姓名</dt><dd>王颢博 · 21 岁</dd>
+          <dt>求职意向</dt><dd>AI 视频生成 / AI 短剧制作 · MG 动画</dd>
+          <dt>学校</dt><dd>德州职业技术学院 · 数字媒体技术（大专在读，2024.09 至今）</dd>
+          <dt>成绩</dt><dd>GPA 3.0 / 4.0 · 专业前 30%</dd>
+          <dt>电话</dt><dd><a href="tel:18365631259">18365631259</a></dd>
+          <dt>邮箱</dt><dd><a href="mailto:2418896033@qq.com">2418896033@qq.com</a></dd>
+        </dl>
+      </div>
+      <div class="r-box">
+        <h3>项目经历</h3>
+        <div class="tl">
+          <div class="tl-item">
+            <span class="when">实习经历</span>
+            <b>济南融谷 · 实习</b>
+            <p>在济南融谷实习数月。工作项目：开心消消乐宣发、直播切片剪辑、开心消消乐 AI 视频生成。</p>
+          </div>
+          <div class="tl-item">
+            <span class="when">大学毕设</span>
+            <b>大学毕设《熬夜与睡眠》</b>
+            <p>大学生睡眠健康科普 MG 动画短片，独立负责策划、分镜、动效与交付，3 分 15 秒，After Effects + Illustrator 制作。</p>
+          </div>
+          <div class="tl-item">
+            <span class="when">2024.09 – 2025.09</span>
+            <b>知识类短视频账号内容创作</b>
+            <p>负责脚本、封面与动效包装，账号播放量累计 10 万。</p>
+          </div>
+          <div class="tl-item">
+            <span class="when">2020.09 – 2021.01</span>
+            <b>CAD 制图师实习 · 吉祥集团</b>
+            <p>工程制图实习，严谨的图纸规范与交付习惯。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="big">天若压我，我便劈天。<br>作品在上面，<em>人随时能聊。</em></p>
+    <p>AI 短剧、MG 动画、新媒体内容、AI 训练相关岗位都可以找我。电话或邮箱联系，回复很快。</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="tel:18365631259">打电话 18365631259</a>
+      <a class="btn" href="mailto:2418896033@qq.com">发邮件 2418896033@qq.com</a>
+    </div>
+    <p class="copy">王颢博 · 作品集 —— AI 视频 / 剪映漫剪 / AE MG 动画</p>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="作品大图">
+  <button type="button" id="lbClose" aria-label="关闭">✕</button>
+  <figure>
+    <img id="lbImg" alt="">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+</div>
+
+<script>
+(function(){
+  var lb=document.getElementById('lb'),img=document.getElementById('lbImg'),cap=document.getElementById('lbCap');
+  function open(src,text,alt){img.src=src;img.alt=alt||'';cap.textContent=text||'';lb.classList.add('open');document.body.style.overflow='hidden';}
+  function close(){lb.classList.remove('open');img.removeAttribute('src');document.body.style.overflow='';}
+  document.querySelectorAll('[data-lb]').forEach(function(el){
+    el.addEventListener('click',function(){
+      var inner=el.querySelector('img');
+      open(el.getAttribute('data-lb'),el.getAttribute('data-cap'),inner?inner.alt:'');
+    });
+  });
+  document.getElementById('lbClose').addEventListener('click',close);
+  lb.addEventListener('click',function(e){if(e.target===lb)close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+})();
+</script>
+</body>
+</html>
